@@ -1,74 +1,33 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
+<img src="assets/header.svg" width="100%" alt="Rashi Johari — Less friction. More creation."/>
 
-<a>
-  <img src="image1.png">
-</a>
-`⏮` &nbsp; `▶` &nbsp; `⏭` &nbsp;&nbsp; ▁ ▃ ▅ ▇ ▅ ▃ ▁ ▃ ▅ ▇ ▅ ▃ ▁
+[LinkedIn](https://www.linkedin.com/in/rashi-johari-746a4b269) · [Email](mailto:rashijohari89@gmail.com)
 
+<img src="assets/player.svg" width="100%" alt="Animated music player"/>
 </div>
 
-<br>
+**Currently building:** Foresight — turning repetitive coding mistakes into actionable insights.
 
-<!-- ═══════════════ ABOUT ═══════════════ -->
+<img src="assets/playlist.svg" width="100%" alt="Project playlist"/>
 
-## 🎧 &nbsp;Liner Notes
+<!-- tracks -->
+| Track | Project |
+|:--|:--|
+| 01 | [Lecture Lens](https://github.com/Rashij-17?tab=repositories&q=lecturelens) |
+| 02 | [Parellel](https://github.com/Rashij-17?tab=repositories&q=parellel) |
+| 03 | [Foresight](https://github.com/Rashij-17?tab=repositories&q=foresight) · in progress |
+<!-- end tracks -->
 
-```text
-ARTIST   : Rashi Johari
-ALBUM    : B.Tech CSE @ JIIT Noida (2024 – 2028)
-GENRE    : Full-stack · Computer vision · Late-night lo-fi
-FEATURING: Headphones, chai, and one more bug fix
-```
+[Browse repositories →](https://github.com/Rashij-17?tab=repositories)
 
-<br>
+### On repeat / GitHub activity
 
-## 🎸 &nbsp;The Instruments
+<sub>Commits and contribution streaks over the past 365 days</sub>
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,c,cpp,py,ts,js&theme=dark" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite&theme=dark" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,firebase,supabase&theme=dark" />
-
-**AI / Tools**
-
-<img src="https://skillicons.dev/icons?i=opencv,git,githubactions,linux&theme=dark" />
-
-</div>
-
-<br>
-
-## 💿 &nbsp;Tracklist
-
-| # | Track | The vibe |
-| :-: | :--- | :--- |
-| 01 | **🔒 Locked-In** | A minimalist student planner, built as a PWA |
-| 02 | **🌍 The Parallel** | Historical analogies for today's news, reasoned by AI |
-| 03 | **🔎 Lecture Lens** | AI-powered tool to extract and summarize whiteboard notes from classes |
-
-<br>
-
-## 📻 &nbsp;Request a Song
+<!-- stats -->
 
 <div align="center">
-
-<a href="mailto:rashijohari17@gmail.com">
-<img src="https://img.shields.io/badge/Drop_a_request-0b0b0f?style=for-the-badge&logo=gmail&logoColor=ec4899&labelColor=0b0b0f&color=ec4899" />
-</a>
-
-<br><br>
-
-<sub>♪ *Thanks for listening. Press play again anytime.* ♪</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:5b21b6,100:0b0b0f&height=110&section=footer" width="100%" alt="" />
-
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rashij-17&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b1425&amp;title_color=82b9ed&amp;text_color=c5d8ef&amp;icon_color=82b9ed" alt="GitHub statistics"/>
+<img width="48%" src="https://streak-stats.demolab.com?user=Rashij-17&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0b1425" alt="Contribution streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rashij-17&amp;bg_color=0b1425&amp;color=9db9d8&amp;line=82b9ed&amp;point=e3efff&amp;area=true&amp;hide_border=true" alt="Contribution activity"/>
 </div>
