@@ -24,3 +24,4 @@
 <img src="assets/activity.svg" width="100%" alt="On repeat / GitHub activity"/>
 
 <!-- stats -->
+<img src="assets/contributions.svg" width="100%" alt="Commits, streaks and daily contributions"/>
