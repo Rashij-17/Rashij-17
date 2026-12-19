@@ -11,7 +11,7 @@
 <!-- tracks -->
 <a href="https://github.com/Rashij-17/lecture_lens"><img src="assets/track-1.svg" width="100%" alt="01 · Lecture Lens (JavaScript, 2026-06-07)"/></a>
 <a href="https://github.com/Rashij-17/The_Parellel"><img src="assets/track-2.svg" width="100%" alt="02 · Parellel (Python, 2026-07-07)"/></a>
-<a href="https://github.com/Rashij-17/Foresight"><img src="assets/track-3.svg" width="100%" alt="03 · Foresight (Python, 2026-12-17)"/></a>
+<a href="https://github.com/Rashij-17/Foresight"><img src="assets/track-3.svg" width="100%" alt="03 · Foresight (Python, 2026-12-18)"/></a>
 <!-- end tracks -->
 
 <div align="center">
