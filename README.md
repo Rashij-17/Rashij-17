@@ -1,4 +1,4 @@
-<img src="./midnight.svg" width="100%" alt="Rashi Johari — Midnight Radio">
+<img src="./midnight.svg" width="100%" alt="Rashi Johari — Midnight Radio, a late-night coding mix">
 
 <p align="center">
   <a href="https://portfolio-rouge-tau-78.vercel.app/">Portfolio</a>　✦　
@@ -8,14 +8,9 @@
 
 ### 🎧 On repeat
 
-I’m Rashi. I build tools for the parts of studying and coding
-where I keep getting stuck.
+I’m Rashi. I build tools for the parts of studying and coding where I keep getting stuck.
 
-Right now I’m building **Foresight** around one question —
-*did I make this same mistake three problems ago?*
-
-It tracks patterns in my coding submissions so I know
-what to practise next.
+Right now I’m building **Foresight** around one question — *did I make this same mistake three problems ago?* It tracks patterns in my coding submissions so I know what to practise next.
 
 ### 💿 The project playlist
 
@@ -29,6 +24,5 @@ what to practise next.
 
 `C++`　`Python`　`JavaScript`　`TypeScript`　`Django`　`Firebase`
 
-<p align="center">
-  <sub>☾　 midnight radio　 ·　 side A ends here　 ·　 pinned projects below　 ↓</sub>
-</p>
+<p align="center"><sub>☾　 midnight radio　 ·　 side A ends here　 ·　 pinned projects below　 ↓</sub></p>
+
