@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="1000" height="110">
+<title>outro</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".45"><stop stop-color="#0b102a"/><stop offset=".57" stop-color="#202366"/><stop offset="1" stop-color="#7452c4"/></linearGradient>
+<linearGradient id="ice"><stop stop-color="#91f2ff"/><stop offset="1" stop-color="#eab3ff"/></linearGradient>
+<linearGradient id="disc" x2=".62" y2="1"><stop offset="0" stop-color="#070925"/><stop offset="0.2" stop-color="#393775"/><stop offset="0.4" stop-color="#090b21"/><stop offset="0.6000000000000001" stop-color="#161335"/><stop offset="0.8" stop-color="#514494"/><stop offset="1" stop-color="#080920"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="110" rx="26"/></clipPath>
+<style>
+text{font-family:Arial,sans-serif;fill:#f5f2ff}
+.label{font-family:Consolas,monospace;letter-spacing:3px;fill:#a4eaff;font-size:17px}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:spin 18s linear infinite}
+.bar{transform-origin:center;transform-box:fill-box;animation:pulse 1s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{to{transform:scaleY(.25)}}}
+</style></defs><g clip-path="url(#frame)"><rect width="1000" height="110" fill="url(#night)"/><path d="M0 50 Q140 -20 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 54 Q140 -13 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 58 Q140 -6 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 62 Q140 1 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 66 Q140 8 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 70 Q140 15 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 74 Q140 22 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><path d="M0 78 Q140 29 270 55 T510 55 T760 55 T1000 55" stroke="#a5cbff" opacity=".32" fill="none"/><rect x="283" y="25" width="434" height="60" rx="30" fill="#131643"/><text x="326" y="61" class="label">END OF SIDE B  /  REPLAY</text></g></svg>

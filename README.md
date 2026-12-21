@@ -1,28 +1,21 @@
-<img src="./midnight.svg" width="100%" alt="Rashi Johari — Midnight Radio, a late-night coding mix">
+<img src="./midnight.svg" width="100%" alt="Rashi Johari | Midnight Radio">
 
 <p align="center">
-  <a href="https://portfolio-rouge-tau-78.vercel.app/">Portfolio</a>　✦　
-  <a href="https://www.linkedin.com/in/rashi-johari-746a4b269/">LinkedIn</a>　✦　
-  <a href="mailto:rashijohari17@gmail.com">Email</a>
+<a href="https://portfolio-rouge-tau-78.vercel.app/">Portfolio</a> &nbsp; &#10022; &nbsp;
+<a href="https://www.linkedin.com/in/rashi-johari-746a4b269/">LinkedIn</a> &nbsp; &#10022; &nbsp;
+<a href="mailto:rashijohari17@gmail.com">Email</a>
 </p>
 
-### 🎧 On repeat
+<img src="./player.svg" width="100%" alt="I am building Foresight to spot recurring mistakes in coding submissions and plan what to practise next.">
 
-I’m Rashi. I build tools for the parts of studying and coding where I keep getting stuck.
+<img src="./playlist.svg" width="100%" alt="Project playlist">
 
-Right now I’m building **Foresight** around one question — *did I make this same mistake three problems ago?* It tracks patterns in my coding submissions so I know what to practise next.
+<a href="https://github.com/Rashij-17/lecture_lens"><img src="./lecture-lens.svg" width="100%" alt="Lecture Lens | Turn slides into quizzes, flashcards and mind maps"></a>
 
-### 💿 The project playlist
+<a href="https://github.com/Rashij-17/Locked-In"><img src="./locked-in.svg" width="100%" alt="Locked-In | Study planner"></a>
 
-| Track | Project | What it does |
-| :---: | --- | --- |
-| `01` | [Lecture Lens](https://github.com/Rashij-17/lecture_lens) | Turns dense slides into flashcards, quizzes and mind maps. |
-| `02` | [Locked-In](https://github.com/Rashij-17/Locked-In) | Keeps study plans and daily tasks in one quiet space. |
-| `03` | [Portfolio](https://portfolio-rouge-tau-78.vercel.app/) | A little more about me and the things I build. |
+<a href="https://portfolio-rouge-tau-78.vercel.app/"><img src="./portfolio.svg" width="100%" alt="Explore my portfolio"></a>
 
-### 🎛️ In the studio
+<img src="./studio.svg" width="100%" alt="C++, Python, JavaScript, TypeScript, Django and Firebase">
 
-`C++`　`Python`　`JavaScript`　`TypeScript`　`Django`　`Firebase`
-
-<p align="center"><sub>☾　 midnight radio　 ·　 side A ends here　 ·　 pinned projects below　 ↓</sub></p>
-
+<a href="https://github.com/Rashij-17"><img src="./outro.svg" width="100%" alt="Replay from the top of my profile"></a>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 288" width="1000" height="288">
+<title>player</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".45"><stop stop-color="#0b102a"/><stop offset=".57" stop-color="#202366"/><stop offset="1" stop-color="#7452c4"/></linearGradient>
+<linearGradient id="ice"><stop stop-color="#91f2ff"/><stop offset="1" stop-color="#eab3ff"/></linearGradient>
+<linearGradient id="disc" x2=".62" y2="1"><stop offset="0" stop-color="#070925"/><stop offset="0.2" stop-color="#393775"/><stop offset="0.4" stop-color="#090b21"/><stop offset="0.6000000000000001" stop-color="#161335"/><stop offset="0.8" stop-color="#514494"/><stop offset="1" stop-color="#080920"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="288" rx="26"/></clipPath>
+<style>
+text{font-family:Arial,sans-serif;fill:#f5f2ff}
+.label{font-family:Consolas,monospace;letter-spacing:3px;fill:#a4eaff;font-size:17px}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:spin 18s linear infinite}
+.bar{transform-origin:center;transform-box:fill-box;animation:pulse 1s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{to{transform:scaleY(.25)}}}
+</style></defs><g clip-path="url(#frame)"><rect width="1000" height="288" fill="url(#night)"/><rect x="36" y="33" width="222" height="222" rx="19" fill="url(#ice)"/><circle cx="147" cy="144" r="86" fill="#161745"/><ellipse cx="147" cy="144" rx="72" ry="26" transform="rotate(0 147 144)" fill="none" stroke="#b3a6ff" stroke-width="1.6"/><ellipse cx="147" cy="144" rx="72" ry="26" transform="rotate(36 147 144)" fill="none" stroke="#b3a6ff" stroke-width="1.6"/><ellipse cx="147" cy="144" rx="72" ry="26" transform="rotate(72 147 144)" fill="none" stroke="#b3a6ff" stroke-width="1.6"/><ellipse cx="147" cy="144" rx="72" ry="26" transform="rotate(108 147 144)" fill="none" stroke="#b3a6ff" stroke-width="1.6"/><ellipse cx="147" cy="144" rx="72" ry="26" transform="rotate(144 147 144)" fill="none" stroke="#b3a6ff" stroke-width="1.6"/><circle cx="147" cy="144" r="17" fill="#9aeaff"/><circle cx="147" cy="144" r="7" fill="#171440"/><text x="298" y="54" class="label">NOW BUILDING   /   01</text><text x="296" y="113" text-anchor="start" font-size="50" font-weight="700" style="fill:white">Foresight</text><text x="298" y="153" text-anchor="start" font-size="24" font-weight="400" style="fill:#f6f5ff">I track recurring mistakes in my coding submissions</text><text x="298" y="186" text-anchor="start" font-size="24" font-weight="400" style="fill:#f6f5ff">so I know what to practise next.</text><rect x="300" y="225" width="565" height="6" rx="5" fill="#6968af"/><rect x="300" y="225" width="347" height="6" rx="5" fill="url(#ice)"/><circle cx="647" cy="228" r="9" fill="#9aeaff"/><rect class="bar" style="animation-delay:-0.0s" x="896" y="219.0" width="6" height="18" rx="5" fill="#9aeaff"/><rect class="bar" style="animation-delay:-0.2s" x="906" y="211.0" width="6" height="34" rx="5" fill="#9aeaff"/><rect class="bar" style="animation-delay:-0.4s" x="916" y="203.5" width="6" height="49" rx="5" fill="#9aeaff"/><rect class="bar" style="animation-delay:-0.6s" x="926" y="214.0" width="6" height="28" rx="5" fill="#9aeaff"/><rect class="bar" style="animation-delay:-0.8s" x="936" y="220.0" width="6" height="16" rx="5" fill="#9aeaff"/></g></svg>
