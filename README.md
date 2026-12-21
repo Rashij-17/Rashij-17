@@ -1,34 +1,34 @@
-<div align="center">
-<img src="assets/header.svg" width="100%" alt="Rashi Johari — Less friction. More creation."/>
+<img src="./midnight.svg" width="100%" alt="Rashi Johari — Midnight Radio">
 
-<img src="assets/player.svg" width="100%" alt="Animated music player"/>
-</div>
+<p align="center">
+  <a href="https://portfolio-rouge-tau-78.vercel.app/">Portfolio</a>　✦　
+  <a href="https://www.linkedin.com/in/rashi-johari-746a4b269/">LinkedIn</a>　✦　
+  <a href="mailto:rashijohari17@gmail.com">Email</a>
+</p>
 
-<p align="center"><sub><strong>Currently building:</strong> Foresight — turning repetitive coding mistakes into actionable insights.</sub></p>
+### 🎧 On repeat
 
-<img src="assets/playlist.svg" width="100%" alt="Project playlist"/>
+I’m Rashi. I build tools for the parts of studying and coding
+where I keep getting stuck.
 
-<!-- tracks -->
-<a href="https://github.com/Rashij-17/lecture_lens"><img src="assets/track-1.svg" width="100%" alt="01 · Lecture Lens (JavaScript, 2026-06-07)"/></a>
-<a href="https://github.com/Rashij-17/The_Parellel"><img src="assets/track-2.svg" width="100%" alt="02 · Parellel (Python, 2026-07-07)"/></a>
-<a href="https://github.com/Rashij-17/Foresight"><img src="assets/track-3.svg" width="100%" alt="03 · Foresight (Python, 2026-12-20)"/></a>
-<!-- end tracks -->
+Right now I’m building **Foresight** around one question —
+*did I make this same mistake three problems ago?*
 
-<div align="center">
-<a href="https://github.com/Rashij-17?tab=repositories"><img src="assets/btn-repos.svg" height="40" alt="Browse repositories"/></a>
-</div>
+It tracks patterns in my coding submissions so I know
+what to practise next.
 
-<img src="assets/activity.svg" width="100%" alt="On repeat / GitHub activity"/>
+### 💿 The project playlist
 
-<!-- stats -->
-<img src="assets/contributions.svg" width="100%" alt="Commits, streaks and daily contributions"/>
-<!-- end stats -->
+| Track | Project | What it does |
+| :---: | --- | --- |
+| `01` | [Lecture Lens](https://github.com/Rashij-17/lecture_lens) | Turns dense slides into flashcards, quizzes and mind maps. |
+| `02` | [Locked-In](https://github.com/Rashij-17/Locked-In) | Keeps study plans and daily tasks in one quiet space. |
+| `03` | [Portfolio](https://portfolio-rouge-tau-78.vercel.app/) | A little more about me and the things I build. |
 
-<br/>
+### 🎛️ In the studio
 
-<div align="center">
-<a href="https://www.linkedin.com/in/rashi-johari-746a4b269"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="mailto:rashijohari17@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"/></a>
-<br/><br/>
-<sub>♪ <em>Less friction. More creation.</em> ♪</sub>
-</div>
+`C++`　`Python`　`JavaScript`　`TypeScript`　`Django`　`Firebase`
+
+<p align="center">
+  <sub>☾　 midnight radio　 ·　 side A ends here　 ·　 pinned projects below　 ↓</sub>
+</p>
